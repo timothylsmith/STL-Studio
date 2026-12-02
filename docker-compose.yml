@@ -25,7 +25,7 @@ services:
       - PYTHONUNBUFFERED=1
       # Serving this behind a reverse proxy on a real domain? Allowlist that
       # hostname or writes are blocked (see docs/docker.md → TRUSTED_HOSTS).
-      # - TRUSTED_HOSTS=stl.example.com
+      - TRUSTED_HOSTS=192.168.0.230
       # Encrypts stored API keys (AI/Cults3D/MMF). Without it, a generated key
       # lives only in memory and stored keys won't survive a restart — set a
       # stable value in .env to persist them (see docs/docker.md → STL_SECRET_KEY).
