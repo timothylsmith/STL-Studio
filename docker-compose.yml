@@ -5,7 +5,7 @@ services:
     # must not be reachable from the LAN. Reach the app via the frontend at
     # http://localhost, which serves the UI and proxies /api to this service.
     ports:
-      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:8001:8000"
     volumes:
       - ./data:/data
       # Mount your external drives here — set LIBRARY_DIR / IMPORT_DIR in .env
